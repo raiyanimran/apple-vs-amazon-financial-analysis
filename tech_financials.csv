@@ -1,0 +1,7 @@
+Company,Fiscal Year,Fiscal Year End,Revenue USD Millions,Operating Income USD Millions,Net Income USD Millions,R&D USD Millions,Source URL
+Apple,2023,2023-09-30,383285,114301,96995,29915,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+Apple,2024,2024-09-28,391035,123216,93736,31370,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+Apple,2025,2025-09-27,416161,133050,112010,34550,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+Amazon,2023,2023-12-31,574785,36852,30425,,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm
+Amazon,2024,2024-12-31,637959,68593,59248,,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm
+Amazon,2025,2025-12-31,716924,79975,77670,,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm
