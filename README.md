@@ -8,6 +8,10 @@ I used Tableau to create an interactive dashboard comparing their financial perf
 
 [View my Tableau Dashboard](https://public.tableau.com/shared/R2JWNXCNG?:display_count=n&:origin=viz_share_link)
 
+## Dashboard Preview
+
+![Apple vs. Amazon Tableau Dashboard](apple-vs-amazon-dashboard.png)
+
 ## What I Looked At
 
 - How revenue changed from 2023 to 2025
